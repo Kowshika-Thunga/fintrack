@@ -1,0 +1,19 @@
+# Node
+node_modules/
+dist/
+
+# Java
+target/
+*.class
+*.jar
+
+# Environment / secrets
+.env
+*.env.local
+
+# Mac junk
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
